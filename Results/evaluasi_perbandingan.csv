@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall (TPR),F1,ROC-AUC,FNR (malware lolos),FPR (alarm palsu),Waktu training (s),Waktu prediksi (s)
+Naive Bayes (GaussianNB),0.9922,0.9876,0.9969,0.9922,0.9951,0.0031,0.0123,0.0853,0.0134
+SVM (rbf),0.9997,0.9995,1.0,0.9997,1.0,0.0,0.0005,3.6911,0.9546

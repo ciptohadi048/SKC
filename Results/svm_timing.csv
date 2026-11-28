@@ -1,0 +1,2 @@
+model,best_params,train_time_s,predict_time_s
+SVM (rbf),"{'C': 100, 'gamma': 0.1, 'kernel': 'rbf'}",3.6910922000024584,0.9545790000047418

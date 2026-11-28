@@ -1,0 +1,2 @@
+model,best_params,train_time_s,predict_time_s
+Naive Bayes (GaussianNB),{'clf__var_smoothing': np.float64(1e-07)},0.08526060000076541,0.013357499999983702
